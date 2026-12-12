@@ -19,11 +19,11 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 tauri-plugin-opener = "2"
 tauri-plugin-dialog = "2"
-rfd = { version = "0.17", default-features = false, features = ["gtk3", "common-controls-v6"] }
+rfd = { version = "0.18", default-features = false, features = ["gtk3", "common-controls-v6"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
-rusqlite = { version = "0.41", features = ["bundled"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
 chrono = "0.4"
 base64 = "0.23"
 uuid = { version = "1", features = ["v4"] }
@@ -41,10 +41,10 @@ tauri-plugin-single-instance = "2"
 
 [target.'cfg(windows)'.dependencies]
 # DPAPI, to keep Pronote passwords encrypted for the Windows user (already in the tree via Tauri).
-windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Cryptography", "Win32_System_JobObjects", "Win32_System_Threading"] }
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Cryptography", "Win32_System_JobObjects", "Win32_System_Threading"] }
 # WebView2's PrintToPdf (note export, print.rs): the versions wry uses.
 webview2-com = "0.39"
-windows = "0.62"
+windows = "0.101"
 reqwest = { version = "0.13", default-features = false, features = ["native-tls", "stream"] }
 futures-util = "0.3"
 
